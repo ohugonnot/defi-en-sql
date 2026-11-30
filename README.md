@@ -72,3 +72,5 @@ OK : 11 fichiers, 319 assertions, 0 echec
 ## Licence
 
 MIT, Odilon Hugonnot, 2026.
+
+Exception : les artefacts de `go/testdata/uniswap-v2-core/` sont copiés tels quels du paquet npm `@uniswap/v2-core` 1.0.1, sous licence GPL-3.0. Le texte de la licence et la provenance sont dans ce dossier.
